@@ -19,6 +19,10 @@
 
 ## 使用方法
 
+**Windows 用户**：直接双击 `run_game.bat`。脚本会自动寻找 Python 并安装缺失的 pygame 依赖，然后启动游戏。
+
+**其他平台 / 手动运行**：
+
 ```bash
 pip install -r requirements.txt
 python src/main.py
@@ -48,6 +52,23 @@ python src/main.py
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## 给帮忙复现的同学（30 秒上手）
+
+1. 安装 Python 3.9 ~ 3.13（**不要装 3.14**，pygame 暂不支持）
+2. 在项目文件夹空白处按住 Shift + 右键 → "在此处打开 PowerShell 窗口"，运行：
+   ```bash
+   git clone https://github.com/Onmay13/hamster-dash.git
+   cd hamster-dash
+   ```
+   （没有 git 的话，也可以直接点 GitHub 页面绿色 `Code` → `Download ZIP` 下载解压）
+3. Windows 用户双击 `run_game.bat` 即可开始玩（F 跑 / J 跳 / L 趴下 / R 重开）
+4. 想验证测试：在 `hamster-dash` 文件夹里打开 PowerShell，运行
+   ```bash
+   pip install -r requirements.txt
+   python -m unittest discover -s tests -v
+   ```
+   看到 `Ran 20 tests ... OK` 就说明复现成功
 
 测试覆盖（20 项）：熔岩碰撞、重力跳跃、加速计时、香蕉皮打滑与惨叫音效、投掷香蕉后暴走追击与镜头抖动、抖动衰减、暴走追得更紧、猫落后后追回画面内、猫保持跟随距离不越过仓鼠、粒子爆发与消亡、道具事件触发、终点判定、输入映射、检查点查找、**丢一次命即失败（一命制）**、墙位置可复现且不与熔岩重叠、熔岩宽度与墙间距约束、站立撞墙/趴下通过、趴下碰撞盒与速度变化、晕眩停止移动并恢复。
 
