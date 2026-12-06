@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# AI 生成的原始大图（带棋盘格水印，仅本地留档，成品已处理为 hamster_portrait.png / family_photo.png）
+assets/images/A_heartwarming_family_portrait_2026-12-05T13-50-45.png
+assets/images/A_highly_polished_kawaii_chibi_2026-12-05T13-35-22.png
